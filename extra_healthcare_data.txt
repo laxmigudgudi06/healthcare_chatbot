@@ -1,0 +1,23 @@
+Q: What is sepsis?
+A: Sepsis is a life-threatening condition caused by the body's response to infection.
+
+Q: What is dengue fever?
+A: Dengue is a mosquito-borne viral infection causing high fever and joint pain.
+
+Q: What is malaria?
+A: Malaria is a disease caused by parasites transmitted through mosquito bites.
+
+Q: What is dehydration?
+A: Dehydration occurs when your body loses more fluids than it takes in.
+
+Q: What is food poisoning?
+A: Food poisoning is illness caused by contaminated food.
+
+Q: What is heat stroke?
+A: Heat stroke occurs when body temperature rises above 40°C due to overheating.
+
+Q: What is jaundice?
+A: Jaundice causes yellowing of the skin due to liver issues.
+
+Q: What is thyroid disorder?
+A: Thyroid disorders affect metabolism due to hormone imbalance.
